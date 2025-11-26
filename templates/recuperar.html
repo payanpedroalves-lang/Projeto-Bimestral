@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NightFlix - Recuperar Senha</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/recuperar.css') }}">
+</head>
+<body>
+  <div class="recuperar-box">
+    <h1>Recuperar Senha</h1>
+    <input type="email" id="emailRec" placeholder="Digite seu email">
+    <button onclick="recuperar()">Recuperar</button>
+    <a href="/entrar">Voltar ao login</a>
+  </div>
+  <script src="{{ url_for('static', filename='js/recuperar.js') }}"></script>
+</body>
+</html>

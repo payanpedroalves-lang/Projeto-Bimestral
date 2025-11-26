@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NightFlix - Entrar</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/entrar.css') }}">
+</head>
+<body>
+  <div class="login-box">
+    <h1>Entrar</h1>
+
+    <input type="email" id="gmail" placeholder="Email">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button id="btnEntrar">Entrar</button>
+    <button id="btnExcluirUsuarios" class="excluir">Excluir Usuário</button>
+
+    <div id="listaUsuarios" class="lista"></div>
+
+    <div class="links">
+      <a href="/recuperar">Esqueceu a senha?</a><br>
+      <a href="/cadastro">Criar conta</a>
+    </div>
+  </div>
+
+  <!-- ⚠️ IMPORTANTE: somente entrar.js -->
+  <script src="{{ url_for('static', filename='js/entrar.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+body {
+    background: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  
+  .recuperar-box {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+  }
+  
+  h1 {
+    color: #e50914;
+    margin-bottom: 15px;
+  }
+  
+  input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  input {
+    background: #1f1f1f;
+    color: white;
+  }
+  
+  button {
+    background: #e50914;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  a {
+    color: white;
+    text-decoration: underline;
+    font-size: 14px;
+  }
+  

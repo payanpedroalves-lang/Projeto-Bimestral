@@ -1,0 +1,105 @@
+/* Corpo da página com fundo da imagem e camadas escuras */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("https://files.tecnoblog.net/wp-content/uploads/2019/01/netflix.jpg") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+  position: relative;
+}
+
+/* Camada escura sobre o fundo */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7); /* Camada preta translúcida */
+}
+
+/* Estilo da caixa de login */
+.login-box {
+  position: relative;
+  background: rgba(0, 0, 0, 0.85); /* Fundo escuro translúcido */
+  padding: 40px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Título com cor vermelha */
+h1 {
+  color: #e50914; /* Cor vermelha no título */
+  margin-bottom: 20px;
+}
+
+/* Estilo dos campos de input e botões */
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Campo de entrada (email e senha) com fundo mais escuro */
+input {
+  background: #1f1f1f; /* Fundo escuro para os campos */
+  color: white;
+}
+
+/* Botão "Entrar" com fundo vermelho */
+button {
+  background: #e50914; /* Cor vermelha */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Efeito hover no botão "Entrar" */
+button:hover {
+  background: #b20710; /* Tom de vermelho mais escuro ao passar o mouse */
+}
+
+/* Links abaixo do formulário com texto claro */
+.links a {
+  color: white;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+/* Estilo para a lista de usuários (em fundo escuro) */
+.lista {
+  margin-top: 20px;
+  background: #111; /* Fundo ainda mais escuro para a lista */
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+}
+
+/* Estilo para cada item da lista de usuários */
+.usuario-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #444;
+}
+
+/* Botões de excluir usuário com fundo vermelho */
+.usuario-item button {
+  background: crimson; /* Fundo vermelho intenso */
+  border: none;
+  padding: 6px 10px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Efeito hover no botão de excluir usuário */
+.usuario-item button:hover {
+  background: red; /* Fundo vermelhão ao passar o mouse */
+}
